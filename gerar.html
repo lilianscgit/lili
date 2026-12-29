@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seu ano no LinkedIn em uma página</title>
+<meta name="description" content="Abra o Excel exportado do LinkedIn e receba o relatório, o texto e a imagem para postar. O arquivo não sai do navegador.">
+<meta property="og:title" content="Seu ano no LinkedIn em uma página">
+<meta property="og:description" content="Abra o Excel exportado do LinkedIn e receba o relatório, o texto e a imagem para postar. O arquivo não sai do navegador.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23062f36'/%3E%3Cpath d='M5 23l6-8 5 4 10-12' fill='none' stroke='%23ffb84d' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="intro"><div class="wrap">
+<h1 style="margin-top:28px">Seu ano no LinkedIn em uma página</h1>
+<p class="lead">Abra o Excel das suas estatísticas e receba um relatório executivo, com texto e imagem prontos para postar.</p>
+<ol class="steps">
+<li>Abra suas <a href="https://www.linkedin.com/analytics/creator/content/?timeRange=past_365_days" target="_blank" rel="noopener">estatísticas de conteúdo no LinkedIn</a>, no computador.</li>
+<li>Confira se o período está em <b>365 dias</b> e clique em <b>Exportar</b>.</li>
+<li>Escolha aqui o arquivo que foi baixado. O nome começa com <b>AggregateAnalytics</b>.</li>
+</ol>
+<label class="drop"><input type="file" id="file" accept=".xlsx"><b>Escolher o arquivo do Excel</b><span>ou solte o arquivo aqui</span></label>
+<p class="err" id="err" role="alert" hidden></p>
+<p class="priv">O arquivo é lido no seu navegador e não é enviado a ninguém. <a href="index.html">Ver um exemplo pronto</a></p>
+</div></header>
+<div id="app"></div>
+<section id="post" hidden><div class="wrap">
+<h2>Leve os números para um post</h2>
+<p class="sub">Ajuste o texto, baixe a imagem e publique. Nada vai para o LinkedIn sem você confirmar lá.</p>
+<div class="share"><div>
+<label for="name">Seu nome no relatório e na imagem</label><input type="text" id="name" style="margin-bottom:24px">
+<label for="txt">Texto do post</label><textarea id="txt"></textarea>
+<div class="acts"><button class="go" id="open">Abrir no LinkedIn com o texto</button><button id="copy">Copiar texto</button><button id="png">Baixar imagem</button><button id="again">Usar outro arquivo</button></div>
+<p class="hint">Confira o nome do post citado no texto. O LinkedIn não recebe a imagem automaticamente. Baixe a imagem e adicione ao post na janela que abrir.</p>
+</div><canvas id="card" role="img" aria-label="Imagem com os seus números para o post"></canvas></div>
+</div></section>
+<footer hidden><div class="wrap" id="foot"></div></footer>
+<script src="app.js"></script>
+<script src="gerar.js"></script>
+</body></html>

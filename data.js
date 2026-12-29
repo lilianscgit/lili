@@ -1,6 +1,6 @@
 // LinkedIn Analytics, 30/12/2025 a 29/12/2026
 // dias: impressões.engajamentos, um par por dia
-const D={days:`102.4 26.0 34.0 79.0 55.5 95.3 131.5 115.3 556.6 118.2 577.9 103.1 36.0 52.2 97.1 69.3 52.0 67.0 557.36 169.7 342.11 111.5 255.9 1757.40 787.7 205.3
+const D0={days:`102.4 26.0 34.0 79.0 55.5 95.3 131.5 115.3 556.6 118.2 577.9 103.1 36.0 52.2 97.1 69.3 52.0 67.0 557.36 169.7 342.11 111.5 255.9 1757.40 787.7 205.3
 105.1 243.8 310.17 729.31 1256.64 473.18 149.6 121.5 696.32 734.29 339.13 618.30 281.9 169.10 133.4 194.3 327.12 490.24 157.2 244.11 143.5 80.6 97.7
 56.3 597.34 312.16 156.4 86.8 100.4 119.1 146.3 163.1 202.8 796.29 236.15 126.1 169.9 126.7 399.10 487.8 188.9 95.3 350.20 596.35 486.21 322.12 366.17
 224.7 112.4 91.8 152.3 105.7 2017.90 604.13 644.22 251.11 217.13 245.9 312.12 1454.39 1813.66 867.30 250.10 158.7 400.6 291.5 1138.50 1746.52 692.16
@@ -27,4 +27,4 @@ posts:[
 ["https://www.linkedin.com/posts/liliansca_junipernetworks-legendarychampion-presales-share-7511054520462852096-Th5u","2026-09-30","Reconhecimento Juniper Legendary Champion",1860,112],
 ["https://www.linkedin.com/posts/liliansca_meliawards-mercadolivre-conversys-share-7433156991570743296-N4E_","2026-02-27","Conversys premiada no Meli Awards 2025",1627,77],
 ["https://www.linkedin.com/posts/liliansca_observabilidade-tiestrataezgica-gestaetodeti-share-7422635296862875648-uz4L","2026-01-29","Observabilidade e gestão estratégica de TI",1537,80]]};
-D.days=D.days.split(/\s+/).map((p,i)=>[new Date(Date.UTC(2025,11,30+i)).toISOString().slice(0,10),...p.split('.').map(Number)]);
+D0.days=D0.days.split(/\s+/).map((p,i)=>[new Date(Date.UTC(2025,11,30+i)).toISOString().slice(0,10),...p.split('.').map(Number)]);
