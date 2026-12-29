@@ -1,4 +1,4 @@
-// Lê a exportação do LinkedIn no próprio navegador. Nada é enviado.
+// Lê a exportação do LinkedIn no próprio navegador. O Excel não é enviado. O nome só é enviado se a pessoa marcar a autorização e clicar em Enviar.
 const LINK='https://lilianscgit.github.io/lili/gerar.html';
 async function xlsx(buf){const v=new DataView(buf),u=new Uint8Array(buf),td=new TextDecoder;let e=buf.byteLength-22;while(e>=0&&v.getUint32(e,true)!=0x06054b50)e--;if(e<0)throw 0;
  let p=v.getUint32(e+16,true),n=v.getUint16(e+10,true);const files={};
@@ -39,7 +39,7 @@ function card(){const c=$('#card'),x=c.getContext('2d'),W=c.width=1080,H=c.heigh
  [[nf(D.imp),'impressões'],[nf(D.reach),'pessoas alcançadas'],[nf(D.nf),'novos seguidores'],[pc(D.rate),'de engajamento']].forEach(([a,b],i)=>{const cx=80+i%2*480,cy=965+(i>>1)*145;T(a,cx,cy,82,'#fff',800,430);T(b,cx,cy+42,31,'#b5d0d2',500,430)});
  x.fillStyle='#ffb84d';x.beginPath();x.roundRect(80,1212,500,82,12);x.fill();T('Gere as suas estatísticas',112,1265,35,'#2b1a00',800,436);T(LINK.replace('https://',''),610,1262,26,'#fff',500,390)}
 let dirty=false;const sync=()=>{if(!dirty)$('#txt').value=postText();card()};
-async function load(f){const er=$('#err');er.hidden=true;try{if(!f)return;const d=parse(await xlsx(await f.arrayBuffer()),f.name);dirty=false;render(d);$('#name').value=D.name;$('#intro').hidden=true;$('#post').hidden=$('#foot').parentNode.hidden=false;redraw();sync();document.fonts?.load('800 40px "Red Hat Display"').then(card);scrollTo(0,0)}catch(e){console.error(e);er.textContent='Não consegui ler este arquivo. Use o Excel exportado do LinkedIn, sem alterações. O nome dele começa com AggregateAnalytics.';er.hidden=false}$('#file').value=''}
+async function load(f){const er=$('#err');er.hidden=true;try{if(!f)return;const d=parse(await xlsx(await f.arrayBuffer()),f.name);dirty=false;render(d);$('#name').value=D.name;$('#quem').value=D.name;$('#ok').checked=false;$('#env').disabled=true;$('#avmsg').hidden=true;$('#intro').hidden=true;$('#post').hidden=$('#foot').parentNode.hidden=false;redraw();sync();document.fonts?.load('800 40px "Red Hat Display"').then(card);scrollTo(0,0)}catch(e){console.error(e);er.textContent='Não consegui ler este arquivo. Use o Excel exportado do LinkedIn, sem alterações. O nome dele começa com AggregateAnalytics.';er.hidden=false}$('#file').value=''}
 $('#file').onchange=e=>load(e.target.files[0]);
 const dz=$('.drop');for(const t of['dragover','drop','dragleave'])dz.addEventListener(t,e=>{e.preventDefault();dz.classList.toggle('over',t=='dragover');if(t=='drop')load(e.dataTransfer.files[0])});
 $('#name').oninput=e=>{D.name=e.target.value;$('#nm').textContent=D.name;card()};
@@ -55,3 +55,7 @@ $('#img').onclick=async()=>{const t=$('#txt').value;
  say(go()?'Imagem copiada. No LinkedIn, clique no texto do post e cole com '+(/Mac/.test(navigator.platform)?'Cmd':'Ctrl')+' + V.':NOPOP)};
 $('#png').onclick=()=>$('#card').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='meu-linkedin.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)});
 $('#again').onclick=()=>{$('#app').innerHTML='';$('#post').hidden=$('#foot').parentNode.hidden=true;$('#intro').hidden=false;redraw=()=>{};scrollTo(0,0)};
+const AVISO='https://script.google.com/macros/s/AKfycbxZtqTm02KaUVtpt5Zfg6aMh9R5W6XYIolsMTrqz9TXK9s5np_cvwduhkcQ0hBszbKp/exec';
+$('#ok').onchange=e=>$('#env').disabled=!e.target.checked;
+$('#aviso').onsubmit=async e=>{e.preventDefault();const b=$('#env'),n=$('#quem').value.trim(),m=t=>{$('#avmsg').textContent=t;$('#avmsg').hidden=false};if(!$('#ok').checked||b.disabled)return;if(n.length<2)return m('Escreva o seu nome antes de enviar.');
+ b.disabled=true;b.textContent='Enviando';try{const r=await(await fetch(AVISO,{method:'POST',body:new URLSearchParams({nome:n})})).json();if(!r.ok)throw 0;$('#ok').checked=false;m('Nome enviado. Obrigada por avisar!')}catch{b.disabled=false;m('Não consegui enviar o seu nome. Tente de novo em alguns instantes.')}b.textContent='Enviar meu nome'};

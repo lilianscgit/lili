@@ -98,3 +98,7 @@ canvas{width:100%;height:auto;border-radius:10px;display:block}
 .wish p{font:700 clamp(24px,3.2vw,38px)/1.25 "Red Hat Display",sans-serif;letter-spacing:-.015em;max-width:30ch;text-wrap:balance}
 .wish b{display:block;margin-top:20px;font-weight:600;font-size:18px}
 td>b{font-weight:600}
+.aviso{margin-top:56px;border-top:1px solid var(--line);padding-top:36px;max-width:640px}
+.ck{display:flex;gap:12px;align-items:flex-start;font-weight:400;margin-bottom:18px;cursor:pointer}
+.ck input{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:var(--teal)}
+button:disabled{opacity:.5;cursor:default}

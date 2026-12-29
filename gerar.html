@@ -31,7 +31,7 @@
 </ol>
 <label class="drop"><input type="file" id="file" accept=".xlsx"><b>Escolher o arquivo do Excel</b><span>ou solte o arquivo aqui</span></label>
 <p class="err" id="err" role="alert" hidden></p>
-<p class="priv">O arquivo é lido no seu navegador e não é enviado a ninguém. <a href="index.html">Ver um exemplo pronto</a></p>
+<p class="priv">O arquivo é lido no seu navegador e não é enviado a ninguém. No fim, você pode avisar a autora que usou o gerador, se quiser. <a href="index.html">Ver um exemplo pronto</a></p>
 </div></header>
 <div id="app"></div>
 <section id="post" hidden><div class="wrap">
@@ -44,6 +44,14 @@
 <p class="msg" id="msg" role="status" hidden></p>
 <p class="hint"><b>Com a minha imagem:</b> o LinkedIn abre com o texto, e você cola a imagem, que já fica copiada.<br><b>Com o cartão de link:</b> o post mostra uma arte com botão, e clicar nela abre este gerador.<br>Antes de publicar, confira o nome do post citado no texto.</p>
 </div><canvas id="card" role="img" aria-label="Imagem com os seus números para o post"></canvas></div>
+<form class="aviso" id="aviso">
+<h3>Avise a Lilian que você usou o gerador (opcional)</h3>
+<label class="ck"><input type="checkbox" id="ok"> <span>Autorizo o envio do meu nome para a Lilian Santos de Carvalho, autora desta página.</span></label>
+<label for="quem">Nome que será enviado</label><input type="text" id="quem" maxlength="80" autocomplete="name">
+<div class="acts"><button class="go" id="env" disabled>Enviar meu nome</button></div>
+<p class="msg" id="avmsg" role="status" hidden></p>
+<p class="hint">Só o nome e a data são enviados. Eles ficam em uma planilha privada da Lilian no Google, para ela saber quem usou o gerador. Seu Excel e seus números não são enviados. Para apagar o registro, <a href="https://www.linkedin.com/in/liliansca/" target="_blank" rel="noopener">fale com ela no LinkedIn</a>.</p>
+</form>
 </div></section>
 <section class="wish"><div class="wrap"><p>Que 2027 seja um ano ótimo para você, com saúde, boas conexões e muitas conquistas para celebrar.</p><b>Lilian Santos de Carvalho</b></div></section>
 <footer hidden><div class="wrap" id="foot"></div></footer>
