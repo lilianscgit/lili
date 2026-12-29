@@ -1,30 +1,29 @@
-// LinkedIn Analytics, 30/12/2025 a 29/12/2026
-// dias: impressões.engajamentos, um par por dia
-const D0={days:`102.4 26.0 34.0 79.0 55.5 95.3 131.5 115.3 556.6 118.2 577.9 103.1 36.0 52.2 97.1 69.3 52.0 67.0 557.36 169.7 342.11 111.5 255.9 1757.40 787.7 205.3
-105.1 243.8 310.17 729.31 1256.64 473.18 149.6 121.5 696.32 734.29 339.13 618.30 281.9 169.10 133.4 194.3 327.12 490.24 157.2 244.11 143.5 80.6 97.7
-56.3 597.34 312.16 156.4 86.8 100.4 119.1 146.3 163.1 202.8 796.29 236.15 126.1 169.9 126.7 399.10 487.8 188.9 95.3 350.20 596.35 486.21 322.12 366.17
-224.7 112.4 91.8 152.3 105.7 2017.90 604.13 644.22 251.11 217.13 245.9 312.12 1454.39 1813.66 867.30 250.10 158.7 400.6 291.5 1138.50 1746.52 692.16
-268.6 271.3 559.15 444.11 309.4 433.9 275.3 185.8 151.1 167.3 812.8 259.8 232.2 681.28 175.4 99.4 137.2 465.25 606.25 230.15 113.1 107.4 43.1 90.1
-523.30 359.19 274.6 71.2 91.5 91.2 101.2 107.2 382.20 461.12 234.11 103.1 62.2 56.1 89.1 69.4 125.7 83.2 29.3 17.1 65.0 90.0 69.0 28.1 21.1 21.1 10.1
-53.3 15.0 309.17 172.5 73.2 9.0 20.1 95.2 30.0 87.6 26.2 27.1 5.0 11.0 36.0 18.1 373.15 86.1 69.3 5.0 15.1 51.1 88.4 62.4 20.0 29.1 9.0 13.1 38.2 36.2
-34.0 560.21 120.3 32.0 25.2 28.0 62.4 15.0 16.1 44.5 21.0 7.0 21.2 30.0 21.5 10.0 11.0 9.0 8.0 358.12 162.5 67.4 23.2 18.1 16.0 10.0 31.1 13.0 22.2
-33.2 35.1 1.0 8.0 7.0 7.0 10.0 12.0 12.0 8.0 7.0 11.0 113.2 63.2 37.0 18.0 5.0 1.0 25.3 14.0 20.0 346.25 1126.44 278.6 165.4 162.5 99.2 162.0 40.0
-921.42 218.10 96.1 931.57 811.55 357.22 125.7 80.9 32.2 26.0 60.2 293.16 403.25 195.6 98.4 59.2 58.5 40.2 61.3 650.32 423.21 585.42 279.-38 61.1 84.0
-614.32 814.30 737.44 305.14 90.3 58.3 90.4 78.6 43.1 406.20 206.8 43.0 37.2 671.26 819.33 1290.66 520.36 187.10 91.1 63.0 98.3 236.2 78.4 66.0 40.3
-36.1 26.0 29.2 49.1 79.0 225.4 71.2 16.0 22.0 26.0 32.1 32.1 20.0 65.0 7.0 10.1 29.0 243.8 228.14 81.6 41.0 27.2 10.0 16.0 28.4 38.0 36.0 31.3 11.0
-11.0 12.0 59.1 84.5 434.27 123.5 28.2 6.0 45.0 14.0 163.7 67.2 12.0 9.0 15.0 16.1 109.7 175.13 379.14 158.7 39.1 339.24 152.15 56.2 58.6 42.1 478.23
-82.1 231.22 260.18 236.16 218.9 105.7 48.3 16.0 15.1 36.3 19.0 25.0 23.1 1506.113 360.17 125.10 452.29 214.16 105.0 71.4 20.2 24.1 41.0 277.23 31.0`,
-fol:[["2026-01",729],["2026-02",707],["2026-03",779],["2026-04",558],["2026-05",555],["2026-06",347],["2026-07",131],["2026-08",677],["2026-09",663],["2026-10",410],["2026-11",549],["2026-12",397]],
-aud:{"Localidade":[["São Paulo e Região",52],["Rio de Janeiro e Região",6],["Campinas e Região",4],["Belo Horizonte e Região",3],["Brasília e Região",3],["Curitiba e Região",2],["Porto Alegre e Região",2]],"Tamanho da empresa":[["Mais de 10.001 funcionários",24],["1.001 a 5.000 funcionários",14],["51 a 200 funcionários",13],["201 a 500 funcionários",8],["11 a 50 funcionários",8],["501 a 1.000 funcionários",8],["5.001 a 10.000 funcionários",7],["2 a 10 funcionários",5]],"Nível de experiência":[["Sênior",34],["Diretor",17],["Gerente",14],["Iniciante",12],["Dirigente (CEO, COO, CFO, CMO)",6],["Vice-Presidente",3],["Parceiro",2],["Proprietário",2]],"Setor":[["Atividades dos serviços de tecnologia da informação",44],["Tecnologia, Informação e Internet",10],["Telecomunicações",9],["Atividades de serviços financeiros",4],["Desenvolvimento de software",4],["Segurança de redes e computadores",3],["Bancos",3],["Atividades de consultoria em gestão empresarial",2],["Comércio varejista",1],["Hospitais e atividades de atenção à saúde humana",1]]},
+// Perfil fictício para a página de exemplo. Nenhum dado aqui é de uma pessoa real.
+// dias: impressões.engajamentos, um par por dia, a partir de 30/12/2025
+const D0={days:`48.1 94.2 45.1 36.1 32.0 37.0 58.1 86.1 58.1 79.1 57.0 29.1 30.0 44.0 78.1 73.1 43.1 67.1 28.0 39.1 99.2 64.1 55.1 78.1 79.1 26.0 37.0 93.1 83.0 55.1
+94.1 82.0 32.0 19.0 59.1 42.1 76.1 95.2 68.2 45.1 18.0 70.0 1856.82 1052.45 612.24 341.14 191.8 29.1 110.1 44.0 45.0 106.0 99.2 38.0 16.0 97.2 64.1 62.1 39.0 49.1
+31.0 44.1 46.1 103.2 38.1 941.39 505.21 258.11 172.7 171.4 36.1 51.1 38.1 35.0 33.0 35.1 100.2 71.1 99.0 84.2 96.0 41.0 25.0 83.1 94.2 58.0 96.1 69.0 27.1 13.0
+96.1 68.1 110.0 106.0 54.1 25.1 35.0 64.1 47.0 46.0 74.1 98.2 39.1 20.0 67.2 1725.72 947.39 534.21 361.12 185.7 34.0 65.2 108.2 102.3 87.1 101.1 13.0 24.1 94.2 52.1
+72.2 56.2 54.0 37.0 31.1 61.1 67.1 80.1 109.2 59.1 36.0 28.1 72.0 69.0 59.0 48.1 48.2 26.1 28.1 87.1 46.1 821.51 524.28 264.15 151.8 87.5 86.0 109.2 62.2 74.2
+108.0 29.0 37.1 50.1 45.1 104.3 88.1 67.1 16.0 24.0 84.3 1412.24 825.13 449.7 277.4 146.2 17.0 56.1 77.1 88.3 83.1 52.1 15.0 23.0 36.0 108.1 91.1 99.3 77.3 24.1
+23.0 71.2 47.1 61.0 94.1 59.0 27.0 16.0 77.2 59.0 47.1 58.1 95.1 21.0 45.1 51.1 98.2 733.31 461.17 263.9 159.5 81.3 93.2 53.2 56.1 93.4 96.1 24.0 17.0 62.1
+107.1 72.3 101.2 43.1 26.0 25.0 107.2 94.1 37.0 56.1 84.2 30.1 40.1 41.0 59.0 84.2 55.2 107.1 24.1 28.0 45.1 67.0 1199.60 725.33 384.17 222.10 139.6 87.1 95.1 72.1
+52.2 55.2 21.0 13.0 42.1 39.1 56.1 106.3 100.3 18.1 45.2 54.2 67.1 98.2 58.2 96.2 35.0 24.0 76.1 58.2 73.3 92.1 82.1 15.0 16.0 79.1 67.1 93.1 719.37 434.20
+193.11 137.6 116.4 87.2 99.1 61.1 93.2 38.0 34.1 97.1 92.3 70.1 81.0 78.1 19.0 17.0 39.1 45.1 604.29 395.16 250.8 109.5 98.3 60.2 97.0 96.2 36.1 44.0 45.2 23.1
+73.0 69.1 86.2 74.1 74.1 36.1 16.0 81.3 103.2 105.2 90.3 79.1 37.1 37.1 67.1 40.2 1538.104 912.57 505.30 265.17 177.10 109.3 35.0 99.4 90.1 52.1 13.0 18.0 47.2 101.1
+106.3 52.1 57.2 45.1 27.1 98.3 50.0 98.4 110.5 47.2 35.0 13.1 83.1 99.3 35.0 97.1 56.1 34.1 40.1 81.0 51.0 96.3 100.1 60.2 43.0 23.1 105.1 105.0 90.1 49.1
+38.1 41.2 45.2 93.1 102.5`,
+fol:[["2026-01",210],["2026-02",342],["2026-03",298],["2026-04",365],["2026-05",287],["2026-06",331],["2026-07",254],["2026-08",376],["2026-09",268],["2026-10",241],["2026-11",402],["2026-12",193]],
+aud:{"loc":[["Curitiba e Região",31],["São Paulo e Região",22],["Florianópolis e Região",9],["Porto Alegre e Região",7],["Belo Horizonte e Região",5],["Recife e Região",3]],"size":[["51 a 200 funcionários",23],["201 a 500 funcionários",18],["1.001 a 5.000 funcionários",15],["11 a 50 funcionários",14],["Mais de 10.001 funcionários",11],["501 a 1.000 funcionários",9]],"lvl":[["Sênior",36],["Gerente",19],["Iniciante",18],["Diretor",9],["Dirigente (CEO, COO, CFO, CMO)",4],["Proprietário",3]],"sec":[["Atividades de consultoria em gestão empresarial",21],["Desenvolvimento de software",16],["Construção civil",12],["Educação",9],["Atividades de serviços financeiros",7],["Comércio varejista",5]]},
 posts:[
-["https://www.linkedin.com/posts/liliansca_nova-oportunidade-ol%C3%A1-rede-estamos-share-7420085273419763712-b5Xg","2026-01-22","Vaga de vendas da Conversys nos Estados Unidos",3978,31],
-["https://www.linkedin.com/posts/liliansca_wifi7-networking-arista-share-7445451141364097024-oAez","2026-04-02","Sales Huddle com a Arista: Wi-Fi 7 e o portfólio de campus",3606,80],
-["https://www.linkedin.com/posts/liliansca_hpe-hybridcloud-transformaaexaetodigital-ugcPost-7439978605029384192-WQhA","2026-03-18","Evento com a HPE sobre SimpliVity, Morpheus e nuvem híbrida",3408,120],
-["https://www.linkedin.com/posts/liliansca_%C3%B3tima-oportunidade-para-fortalecer-o-di%C3%A1logo-ugcPost-7444818721480585216-TPBM","2026-04-01","Conversa sobre cibersegurança com cliente",2562,85],
-["https://www.linkedin.com/posts/liliansca_conversys-gestoradoano-lideranaexa-share-7539691757979115521-BAUM","2026-12-18","Gestora do Ano 2026 na Conversys",2425,172],
-["https://www.linkedin.com/posts/liliansca_ol%C3%A1-estamos-com-uma-oportunidade-para-coordenador-share-7442567998139293696-5vKX","2026-03-25","Vaga de coordenação de segurança da informação (SOC)",2004,42],
-["https://www.linkedin.com/posts/liliansca_mindthesec-conversys-cybersecurity-ugcPost-7505714648751595522-7oc8","2026-09-15","Primeiro dia no Mind The Sec 2026",1864,80],
-["https://www.linkedin.com/posts/liliansca_junipernetworks-legendarychampion-presales-share-7511054520462852096-Th5u","2026-09-30","Reconhecimento Juniper Legendary Champion",1860,112],
-["https://www.linkedin.com/posts/liliansca_meliawards-mercadolivre-conversys-share-7433156991570743296-N4E_","2026-02-27","Conversys premiada no Meli Awards 2025",1627,77],
-["https://www.linkedin.com/posts/liliansca_observabilidade-tiestrataezgica-gestaetodeti-share-7422635296862875648-uz4L","2026-01-29","Observabilidade e gestão estratégica de TI",1537,80]]};
+["","2026-02-10","Cinco lições do meu primeiro ano como gestora de projetos",4210,196],
+["","2026-04-14","Como organizamos a virada de sistema sem parar a operação",3890,171],
+["","2026-11-11","Certificação em gestão de projetos concluída",3540,248],
+["","2026-06-09","Vaga aberta: analista de projetos pleno",3120,58],
+["","2026-08-19","Palestra sobre metodologias ágeis fora da área de TI",2760,142],
+["","2026-03-05","Checklist para reuniões que terminam no horário",1980,93],
+["","2026-05-20","O que aprendi com um projeto que atrasou",1870,121],
+["","2026-07-15","Três indicadores que acompanho toda semana",1640,74],
+["","2026-09-24","Bastidores do encontro anual da equipe",1490,88],
+["","2026-10-14","Livros de liderança que recomendo",1320,69]]};
 D0.days=D0.days.split(/\s+/).map((p,i)=>[new Date(Date.UTC(2025,11,30+i)).toISOString().slice(0,10),...p.split('.').map(Number)]);
